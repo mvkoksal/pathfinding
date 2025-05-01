@@ -10,7 +10,8 @@ typedef enum dir {
 
 // Used to store a list of movement directions
 typedef struct movelist {
-  // TODO
+  dir_t *moves;
+  int capacity;
 } movelist_t;
 
 // Initialize a movelist. The m parameter points to space that holds a movelist
