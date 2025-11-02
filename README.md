@@ -22,7 +22,8 @@ This is a terminal-based **pathfinding** simulation project, where the program c
 - Clear terminal display for easy visualization  
 
 ## Requirements
-- C compiler (clang recommended for the Makefile)  
+- C compiler (clang recommended for the Makefile)
+- **ncurses** library installed  
 - Terminal or command-line interface  
 
 ## How to Run
