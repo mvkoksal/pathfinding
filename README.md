@@ -29,4 +29,6 @@ This is a terminal-based **pathfinding** simulation project, where the program c
 ## How to Run
 ```bash
 make
-./pathfinding
+./pathfinding <mapname>
+# Example:
+./pathfinding castle.map
